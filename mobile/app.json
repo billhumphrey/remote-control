@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "ESP32 Remote",
+    "slug": "esp32-remote",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.esp32remote.app"
+    }
+  }
+}
