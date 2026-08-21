@@ -1,4 +1,4 @@
-# ESP32 Remote Control (MVP)
+# ESP32 Remote Control
 
 A minimal remote-control system: a React Native (Expo) mobile app talks to an
 ESP32 over Wi-Fi using a simple HTTP REST API. No auth, no database, no cloud
